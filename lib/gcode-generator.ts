@@ -140,8 +140,8 @@ export function generateGcode(
         return "; No paths to generate\nG28 ; Home all axes\n"
     }
 
-    // Z positions (penOffsetZ is 0 or negative)
-    const penDownZ = settings.penOffsetZ
+    // Z positions (penOffsetZ is negative in UI, but pushes Z up in G-code)
+    const penDownZ = Math.abs(settings.penOffsetZ)
     const penUpZ = penDownZ + settings.penLiftDistance
 
     // Optimize path order for minimal travel
