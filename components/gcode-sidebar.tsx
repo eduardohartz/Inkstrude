@@ -122,8 +122,8 @@ export function GcodeSidebar({
   const hasImageElements = elements.some(el => el.type === 'image')
 
   return (
-    <aside className="flex h-full w-80 flex-shrink-0 flex-col border-r border-border bg-card">
-      <div className="flex flex-shrink-0 items-center gap-2.5 border-b border-border px-4 py-3">
+    <aside className="flex h-full w-80 shrink-0 flex-col border-r border-border bg-card">
+      <div className="flex shrink-0 items-center gap-2.5 border-b border-border px-4 py-3">
         <InkstrudeLogo className="size-7" />
         <h1 className="text-lg font-bold tracking-tight text-foreground">Inkstrude</h1>
       </div>
@@ -465,7 +465,7 @@ export function GcodeSidebar({
         </div>
       </div>
 
-      <div className="flex-shrink-0 border-t border-border p-4">
+      <div className="shrink-0 border-t border-border p-4">
         <Button
           onClick={onDownloadGcode}
           disabled={!hasContent || undefined}
