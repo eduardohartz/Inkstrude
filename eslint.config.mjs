@@ -9,7 +9,8 @@ export default antfu(
     },
     {
         rules: {
-            "node/prefer-global/buffer": "off",
+            "style/max-statements-per-line": "off",
+            "no-cond-assign": "off",
         },
     },
 )
